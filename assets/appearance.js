@@ -21,7 +21,7 @@
   applyTheme();
 
   document.addEventListener("DOMContentLoaded", () => {
-    const control = document.querySelector("[data-appearance]");
+    const control = document.querySelector(".appearance[data-appearance]");
     if (!control) return;
 
     const options = control.querySelectorAll('input[name="appearance"]');
