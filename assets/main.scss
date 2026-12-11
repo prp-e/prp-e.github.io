@@ -664,3 +664,4 @@ code { font-family: var(--mono); }
   }
 
   .night-hero h1 {
+    font-size: clamp(2rem, 11vw, 3.75rem);
