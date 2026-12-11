@@ -478,6 +478,7 @@ code,
 .night-post-bar > .night-nav { margin-inline-start: auto; }
 
 .wrapper.appearance-header {
+  inline-size: calc(100% - 2 * clamp(0.65rem, 2.5vw, 2rem));
   max-width: none;
   padding-inline: clamp(0.65rem, 2.5vw, 2rem);
   direction: ltr;
