@@ -11,3 +11,4 @@ permalink: /about/
 
       <h2>Building with generative AI</h2>
       <p>I co-developed MaralGPT, a Persian–English instruction model, and founded Mann-E, where I turned image-model fine-tunes into a product for images, video, and 3D assets. I still enjoy the part of engineering that made that first calculator satisfying: getting something to work and figuring out how to explain it.</p>
+    </div>
