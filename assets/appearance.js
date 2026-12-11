@@ -6,3 +6,4 @@
 
   try {
     preferred = localStorage.getItem(key);
+  } catch {
