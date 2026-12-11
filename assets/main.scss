@@ -160,7 +160,7 @@ blockquote { color: var(--muted); }
 
 .signal-log-list > li:first-child::before {
   background: var(--cursor);
-  box-shadow: 0 0 0.75rem #ffc34d50;
+  box-shadow: 0 0 0.75rem var(--cursor-glow);
 }
 
 .signal-log-list > li:not(:last-child)::after {
