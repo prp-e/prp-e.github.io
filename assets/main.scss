@@ -420,7 +420,7 @@ code,
   inline-size: 1px;
   block-size: 1px;
   opacity: 0;
-}
+  appearance: none;
 
 .appearance-options label span {
   display: grid;
