@@ -19,3 +19,4 @@ permalink: /about/
   </div>
 
   <ul class="about-links" role="list" aria-label="More about me">
+    <li><a href="https://github.com/prp-e">GitHub <span aria-hidden="true">↗</span></a></li>
