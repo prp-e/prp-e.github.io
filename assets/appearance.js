@@ -23,3 +23,4 @@
   document.addEventListener("DOMContentLoaded", () => {
     const control = document.querySelector("[data-appearance]");
     if (!control) return;
+
