@@ -53,7 +53,6 @@
     slider.addEventListener("click", () => { if (!preferred) choose(modes[slider.valueAsNumber]); });
     reset.addEventListener("click", () => {
       choose(null);
-      slider.focus();
     system.addEventListener("change", refresh);
     refresh();
     control.hidden = false;
