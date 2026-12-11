@@ -103,7 +103,7 @@ blockquote { color: var(--muted); }
 
 .night-trace {
   stroke: var(--signal);
-  filter: drop-shadow(0 0 5px #32dfffaa);
+  filter: drop-shadow(0 0 5px var(--signal-glow));
 }
 
 .night-cursor { stroke: var(--cursor); }
