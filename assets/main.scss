@@ -358,3 +358,4 @@ code,
   --code-number: #8a4000;
 }
 
+:root[data-appearance="light"] { @include light-appearance; }
