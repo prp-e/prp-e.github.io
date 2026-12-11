@@ -1,6 +1,5 @@
 ---
 layout: home
-image: /assets/home/after-hours-workbench.webp
 description: "Muhammadreza Haghiri’s personal blog and project gallery, with notes on hardware, operating systems, AI, and building software for Persian."
 ---
 <ul class="project-grid" role="list" aria-label="Selected projects">
