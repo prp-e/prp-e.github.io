@@ -6,4 +6,4 @@ permalink: /about/
 
 # Muhammadreza Haghiri
 
-Hello, I am [Muhammadreza Haghiri](https://haghiri75.com/en), an engineer and entrepreneur from Iran.
+      <h2>Computer vision and Persian</h2>
