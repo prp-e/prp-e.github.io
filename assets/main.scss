@@ -376,7 +376,7 @@ code,
   :root:not([data-appearance]) { @include light-appearance; }
 }
 
-:root[data-appearance="dim"] {
+:root[data-appearance="lights-out"] {
   --canvas: #15202b;
   --text: #f0f5fa;
   --muted: #b6c6d6;
