@@ -28,3 +28,4 @@
     const reset = control.querySelector("[data-appearance-system]");
 
     function refresh() {
+      const mode = applyTheme();
