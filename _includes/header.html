@@ -2,7 +2,7 @@
   <div class="wrapper night-post-bar">
     <a class="night-wordmark" href="{{ '/' | relative_url }}"><bdi>{{ site.title | escape }}</bdi></a>
     <nav class="night-nav" aria-label="Main navigation">
-      <a href="{{ '/' | relative_url }}#writing">Writing</a>
+      <a href="{{ '/posts/' | relative_url }}"{% if page.url == '/posts/' %} aria-current="page"{% endif %}>Posts</a>
       <a href="{{ '/about/' | relative_url }}">About</a>
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
     </nav>

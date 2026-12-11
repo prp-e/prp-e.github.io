@@ -4,7 +4,7 @@
   <body>
     <header class="wrapper">
       <nav class="night-nav" aria-label="Main navigation">
-        <a href="#writing">Writing</a>
+        <a href="{{ '/posts/' | relative_url }}">Posts</a>
         <a href="{{ '/about/' | relative_url }}">About</a>
         <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
       </nav>
@@ -18,20 +18,7 @@
         <p class="night-tagline">The demonstration speaks for itself.</p>
       </section>
 
-      <section class="night-writing wrapper" id="writing" aria-label="Writing">
-        {{ content }}
-        <ul class="night-list" role="list">
-          {%- for post in site.posts -%}
-            <li>
-              <a href="{{ post.url | relative_url }}">
-                <h2 dir="auto"{% if post.lang %} lang="{{ post.lang | escape }}"{% endif %}>{{ post.title | escape }}</h2>
-                <time dir="ltr" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
-                <span class="night-list-arrow" aria-hidden="true">→</span>
-              </a>
-            </li>
-          {%- endfor -%}
-        </ul>
-      </section>
+      {{ content }}
     </main>
 
     {%- include footer.html -%}
