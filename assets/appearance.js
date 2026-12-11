@@ -1,6 +1,7 @@
 (() => {
   const key = "dorian-glitch-appearance";
   const modes = ["light", "dark", "lights-out"];
+  const labels = ["Light", "Dark", "Lights Out"];
   const system = window.matchMedia("(prefers-color-scheme: dark)");
   let preferred;
 
