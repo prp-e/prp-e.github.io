@@ -362,3 +362,4 @@ code,
 
 @media (prefers-color-scheme: light) {
   :root:not([data-appearance]) { @include light-appearance; }
+}
