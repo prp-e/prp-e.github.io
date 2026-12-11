@@ -30,6 +30,7 @@
     function refresh() {
       const mode = applyTheme();
       const position = modes.indexOf(mode);
+      slider.value = position;
       reset.hidden = !preferred;
     }
 
