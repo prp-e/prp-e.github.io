@@ -27,3 +27,4 @@
     const options = control.querySelectorAll('input[name="appearance"]');
     const reset = control.querySelector("[data-appearance-system]");
 
+    function refresh() {
