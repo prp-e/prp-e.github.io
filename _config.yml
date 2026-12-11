@@ -60,3 +60,4 @@ defaults:
     values:
       image:
         path: /assets/social/picture-of-dorian-glitch.jpg
+        width: 1200
