@@ -606,3 +606,4 @@ code,
 .workbench-feature a span { margin-inline-start: 0.35em; }
 
 .workbench-feature-signal .night-signal {
+  height: clamp(2rem, 6vw, 4.5rem);
