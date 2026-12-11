@@ -429,6 +429,7 @@ code,
   position: relative;
   display: grid;
   place-items: center;
+  min-block-size: 2.75rem;
 
 .appearance-options input {
   position: absolute;
