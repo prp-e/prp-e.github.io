@@ -50,7 +50,7 @@
     });
     reset.addEventListener("click", () => {
       choose(null);
-      control.querySelector("input:checked").focus();
+      slider.focus();
     });
     system.addEventListener("change", refresh);
     refresh();
