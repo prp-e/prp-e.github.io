@@ -422,6 +422,7 @@ code,
   border-radius: 2rem;
   background: var(--canvas);
   transform: translateX(calc(var(--appearance-position, 1) * 2.75rem));
+  transition: transform 180ms ease-out;
 
 .appearance-options input {
   position: absolute;
