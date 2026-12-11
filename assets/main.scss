@@ -379,3 +379,4 @@ code,
 
 .highlight span { color: var(--text); background: transparent; }
 .highlight :is(.c, .c1, .cm, .cp, .cs) { color: var(--code-comment); }
+.highlight :is(.k, .kc, .kd, .kn, .kp, .kr, .kt) { color: var(--code-keyword); }
