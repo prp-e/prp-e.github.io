@@ -18,3 +18,4 @@ permalink: /about/
     </figure>
   </div>
 
+  <ul class="about-links" role="list" aria-label="More about me">
