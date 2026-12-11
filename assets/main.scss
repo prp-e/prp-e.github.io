@@ -364,3 +364,4 @@ code,
   :root:not([data-appearance]) { @include light-appearance; }
 }
 
+:root[data-appearance="dim"] {
