@@ -29,3 +29,4 @@
 
     function refresh() {
       const mode = applyTheme();
+      options.forEach((option) => { option.checked = option.value === mode; });
