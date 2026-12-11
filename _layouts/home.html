@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+<html {% include document-attributes.html %}>
   {%- include head.html -%}
   <body>
     <header class="wrapper">
@@ -24,8 +24,8 @@
           {%- for post in site.posts -%}
             <li>
               <a href="{{ post.url | relative_url }}">
-                <h2>{{ post.title | escape }}</h2>
-                <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+                <h2 dir="auto"{% if post.lang %} lang="{{ post.lang | escape }}"{% endif %}>{{ post.title | escape }}</h2>
+                <time dir="ltr" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
                 <span class="night-list-arrow" aria-hidden="true">→</span>
               </a>
             </li>

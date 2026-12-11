@@ -211,3 +211,33 @@ blockquote { color: var(--muted); }
   color: var(--muted);
   font-family: ui-monospace, monospace;
 }
+
+/* Let each prose block follow its first strong character. */
+.page-content :is(p, li, dd, dt, h1, h2, h3, h4, h5, h6, figcaption, td, th):not([dir]) {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+
+[dir="rtl"] :is(ul, ol) {
+  margin-left: 0;
+  margin-inline-start: 1.875rem;
+}
+
+[dir="rtl"] blockquote {
+  border-left: 0;
+  border-inline-start: 4px solid var(--rule);
+  padding-left: 0;
+  padding-inline-start: 0.75rem;
+}
+
+pre,
+code,
+.night-list time,
+.post-meta time {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.night-list time { justify-self: start; }
+
+[dir="rtl"] .night-list-arrow { transform: scaleX(-1); }

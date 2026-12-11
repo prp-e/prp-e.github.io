@@ -1,0 +1,11 @@
+{%- assign document_lang = page.lang | default: site.lang | default: 'en' -%}
+{%- assign language_parts = document_lang | downcase | split: '-' -%}
+{%- assign rtl_languages = 'ar,ckb,dv,fa,he,ks,ps,sd,ug,ur,yi' | split: ',' -%}
+{%- assign document_dir = 'ltr' -%}
+{%- if rtl_languages contains language_parts.first -%}
+  {%- assign document_dir = 'rtl' -%}
+{%- endif -%}
+{%- if page.dir == 'rtl' or page.dir == 'ltr' or page.dir == 'auto' -%}
+  {%- assign document_dir = page.dir -%}
+{%- endif -%}
+lang="{{ document_lang | escape }}" dir="{{ document_dir }}"
