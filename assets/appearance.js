@@ -34,3 +34,4 @@
     }
 
     function choose(mode) {
+      preferred = mode;
