@@ -35,7 +35,6 @@
       slider.value = position;
       slider.setAttribute("aria-valuetext", labels[position]);
       control.style.setProperty("--appearance-position", position);
-      reset.hidden = !preferred;
     }
 
     function choose(mode) {
