@@ -45,3 +45,4 @@
     }
 
     options.forEach((option) => {
+      option.addEventListener("change", () => { if (option.checked) choose(option.value); });
