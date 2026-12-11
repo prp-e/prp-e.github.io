@@ -409,6 +409,7 @@ code,
   position: relative;
   display: grid;
   grid-template-columns: repeat(3, 2.75rem);
+  isolation: isolate;
   border: 1px solid var(--rule);
   border-radius: 2rem;
   background: var(--panel);
