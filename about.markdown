@@ -5,6 +5,7 @@ permalink: /about/
 ---
 
       <h2>From Visual Basic to Linux</h2>
+      <p>My first program was a Visual Basic window with a “Hello World” label. A calculator came next, and school robotics competitions got me into C++. In high school, reading about operating-system design sent me down a Linux rabbit hole. I released an Ubuntu-based system called Jabir OS, which brought me into the free-software community. I went on to study computer hardware engineering at Islamic Azad University, Central Tehran Branch.</p>
 
       <h2>Computer vision and Persian</h2>
       <p>I got serious about AI through computer vision. I wrote tutorials in Persian because good material in my language was hard to find. I also built a sign-language recognition prototype and worked on Persian OCR, using separate detectors for digits and letters.</p>
