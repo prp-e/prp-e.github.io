@@ -4,3 +4,4 @@
   const system = window.matchMedia("(prefers-color-scheme: dark)");
   let preferred;
 
+  try {
