@@ -55,7 +55,7 @@ a:focus-visible {
 pre,
 code,
 .highlighter-rouge .highlight {
-  background: #10161c;
+  background: var(--code);
   border-color: var(--rule);
 }
 
