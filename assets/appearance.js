@@ -51,3 +51,4 @@
     reset.addEventListener("click", () => {
       choose(null);
       control.querySelector("input:checked").focus();
+    });
