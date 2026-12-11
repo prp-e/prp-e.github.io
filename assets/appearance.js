@@ -24,3 +24,4 @@
     const control = document.querySelector("[data-appearance]");
     if (!control) return;
 
+    const options = control.querySelectorAll('input[name="appearance"]');
