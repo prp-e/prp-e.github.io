@@ -21,3 +21,4 @@
   applyTheme();
 
   document.addEventListener("DOMContentLoaded", () => {
+    const control = document.querySelector("[data-appearance]");
