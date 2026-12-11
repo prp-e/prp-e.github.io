@@ -41,3 +41,4 @@
       } catch {
         // Keep the manual choice for this page when storage is unavailable.
       }
+      refresh();
