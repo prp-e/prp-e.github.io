@@ -10,3 +10,4 @@
     // The site can still follow the system when storage is unavailable.
   }
 
+  if (!modes.has(preferred)) preferred = null;
