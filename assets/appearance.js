@@ -27,7 +27,6 @@
     if (!control) return;
 
     const slider = control.querySelector('input[type="range"]');
-    const reset = control.querySelector("[data-appearance-system]");
 
     function refresh() {
       const mode = applyTheme();
