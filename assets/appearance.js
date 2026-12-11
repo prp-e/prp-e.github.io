@@ -38,3 +38,4 @@
       try {
         if (mode) localStorage.setItem(key, mode);
         else localStorage.removeItem(key);
+      } catch {
