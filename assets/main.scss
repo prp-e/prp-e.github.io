@@ -306,7 +306,7 @@ code,
   aspect-ratio: 12 / 7;
   background-color: #080e13;
   background-image:
-    linear-gradient(#79eaff13 1px, transparent 1px),
+    linear-gradient(var(--blueprint-grid) 1px, transparent 1px),
     linear-gradient(90deg, #79eaff13 1px, transparent 1px);
   background-size: 1.25rem 1.25rem;
 }
