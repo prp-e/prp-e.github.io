@@ -1,5 +1,6 @@
 <header class="site-header">
   <div class="wrapper night-post-bar">
+    {% include appearance.html %}
     <a class="night-wordmark" href="{{ '/' | relative_url }}"><bdi>{{ site.title | escape }}</bdi></a>
     <nav class="night-nav" aria-label="Main navigation">
       <a href="{{ '/posts/' | relative_url }}"{% if page.url == '/posts/' %} aria-current="page"{% endif %}>Posts</a>
