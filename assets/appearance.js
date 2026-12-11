@@ -33,3 +33,4 @@
       reset.hidden = !preferred;
     }
 
+    function choose(mode) {
