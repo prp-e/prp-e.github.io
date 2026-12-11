@@ -31,6 +31,7 @@
       const mode = applyTheme();
       const position = modes.indexOf(mode);
       slider.value = position;
+      slider.setAttribute("aria-valuetext", labels[position]);
       reset.hidden = !preferred;
     }
 
