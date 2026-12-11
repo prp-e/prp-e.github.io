@@ -427,3 +427,4 @@ code,
 
 .appearance-options input:focus-visible + span,
 .appearance button:focus-visible {
+  outline: 2px solid var(--cursor);
