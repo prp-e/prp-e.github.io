@@ -378,3 +378,4 @@ code,
 }
 
 .highlight span { color: var(--text); background: transparent; }
+.highlight :is(.c, .c1, .cm, .cp, .cs) { color: var(--code-comment); }
