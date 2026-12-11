@@ -553,3 +553,4 @@ code,
 .about-links span { color: var(--cursor); }
 
 @media (max-width: 48rem) {
+  .about-workbench-grid { grid-template-columns: 1fr; }
