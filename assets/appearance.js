@@ -10,7 +10,7 @@
     // The site can still follow the system when storage is unavailable.
   }
 
-  if (!modes.has(preferred)) preferred = null;
+  if (preferred === "dim") preferred = "lights-out";
 
   function applyTheme() {
     const mode = preferred || (system.matches ? "dark" : "light");
