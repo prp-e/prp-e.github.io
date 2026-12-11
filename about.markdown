@@ -21,3 +21,4 @@ permalink: /about/
   <ul class="about-links" role="list" aria-label="More about me">
     <li><a href="https://github.com/prp-e">GitHub <span aria-hidden="true">↗</span></a></li>
     <li><a href="https://prp-e.github.io/resume/">Résumé <span aria-hidden="true">↗</span></a></li>
+    <li><a href="https://haghiri75.com/محمدرضا-حقیری-کیست؟/" hreflang="fa">Persian bio <span aria-hidden="true">↗</span></a></li>
