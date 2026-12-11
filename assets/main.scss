@@ -444,6 +444,7 @@ code,
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .appearance-options::before { transition: none; }
 }
 
 .appearance button {
