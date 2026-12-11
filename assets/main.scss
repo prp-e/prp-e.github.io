@@ -535,3 +535,4 @@ code,
   display: block;
   width: 100%;
   height: auto;
+  filter: sepia(var(--art-sepia, 0)) brightness(var(--art-contrast));
