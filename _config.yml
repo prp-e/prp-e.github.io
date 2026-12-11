@@ -56,3 +56,4 @@ plugins:
 
 defaults:
   - scope:
+      path: ""
