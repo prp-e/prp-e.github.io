@@ -454,7 +454,7 @@ code,
   border: 0;
 }
 
-.appearance-options:focus-within,
+.appearance-options:focus-within {
 .appearance button:focus-visible {
   outline: 2px solid var(--cursor);
   outline-offset: 3px;
