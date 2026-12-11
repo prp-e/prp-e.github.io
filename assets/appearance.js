@@ -29,7 +29,7 @@
 
     function refresh() {
       const mode = applyTheme();
-      options.forEach((option) => { option.checked = option.value === mode; });
+      const position = modes.indexOf(mode);
       reset.hidden = !preferred;
     }
 
