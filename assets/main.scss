@@ -414,6 +414,7 @@ code,
 }
 
 .appearance-options::before {
+  content: "";
 
 .appearance-options input {
   position: absolute;
