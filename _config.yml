@@ -58,3 +58,4 @@ defaults:
   - scope:
       path: ""
     values:
+      image:
