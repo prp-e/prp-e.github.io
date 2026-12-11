@@ -12,3 +12,4 @@
 
   if (!modes.has(preferred)) preferred = null;
 
+  function applyTheme() {
