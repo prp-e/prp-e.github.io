@@ -434,7 +434,7 @@ code,
 
 .appearance-options input::-webkit-slider-thumb {
   appearance: none;
-  background: var(--canvas);
+  inline-size: 2.75rem;
 }
 
 .appearance-options input::-moz-range-thumb {
