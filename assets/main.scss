@@ -323,7 +323,7 @@ code,
 }
 
 .project-illustration img {
-  filter: brightness(var(--art-contrast));
+  filter: sepia(var(--art-sepia, 0)) brightness(var(--art-contrast));
   display: block;
   width: 100%;
   height: auto;
