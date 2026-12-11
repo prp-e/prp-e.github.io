@@ -62,3 +62,4 @@ defaults:
         path: /assets/social/picture-of-dorian-glitch.jpg
         width: 1200
         height: 630
+        alt: "Picture of Dorian Glitch above an electronics workbench lit in cyan and amber."
