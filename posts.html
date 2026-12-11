@@ -3,15 +3,19 @@ layout: default
 title: Posts
 permalink: /posts/
 ---
-<section class="night-writing" aria-labelledby="posts-title">
+<section class="signal-log" aria-labelledby="posts-title">
   <h1 id="posts-title">{{ page.title | escape }}</h1>
-  <ul class="night-list" role="list">
+  {% include night-signal.html %}
+  <ul class="signal-log-list" role="list">
     {%- for post in site.posts -%}
+      {%- assign summary = post.description | default: post.subtitle -%}
       <li>
-        <a href="{{ post.url | relative_url }}">
-          <h2 dir="auto"{% if post.lang %} lang="{{ post.lang | escape }}"{% endif %}>{{ post.title | escape }}</h2>
+        <a href="{{ post.url | relative_url }}"{% if post.lang %} lang="{{ post.lang | escape }}"{% endif %}>
           <time dir="ltr" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
-          <span class="night-list-arrow" aria-hidden="true">→</span>
+          <h2 dir="auto">{{ post.title | escape }}</h2>
+          {%- if summary and summary != empty -%}
+            <p dir="auto">{{ summary | escape }}</p>
+          {%- endif -%}
         </a>
       </li>
     {%- endfor -%}
