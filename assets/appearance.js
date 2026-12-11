@@ -31,3 +31,4 @@
       const mode = applyTheme();
       options.forEach((option) => { option.checked = option.value === mode; });
       reset.hidden = !preferred;
+    }
