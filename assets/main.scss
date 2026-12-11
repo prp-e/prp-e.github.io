@@ -360,3 +360,4 @@ code,
 
 :root[data-appearance="light"] { @include light-appearance; }
 
+@media (prefers-color-scheme: light) {
