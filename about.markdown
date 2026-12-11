@@ -1,6 +1,7 @@
 ---
 layout: default
 title: About Me
+description: "Meet Muhammadreza Haghiri, a computer hardware engineer and Mann-E founder working across operating systems, computer vision, and Persian-language AI."
 permalink: /about/
 ---
 <article class="about-workbench" aria-labelledby="about-name">
