@@ -45,7 +45,7 @@
     }
 
     slider.addEventListener("input", () => choose(modes[slider.valueAsNumber]));
-      option.addEventListener("change", () => { if (option.checked) choose(option.value); });
+    slider.addEventListener("click", () => { if (!preferred) choose(modes[slider.valueAsNumber]); });
       option.addEventListener("click", () => { if (!preferred && option.checked) choose(option.value); });
     });
     reset.addEventListener("click", () => {
