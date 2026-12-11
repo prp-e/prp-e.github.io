@@ -13,3 +13,4 @@
   if (!modes.has(preferred)) preferred = null;
 
   function applyTheme() {
+    const mode = preferred || (system.matches ? "dark" : "light");
