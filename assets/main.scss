@@ -406,7 +406,7 @@ code,
 .appearance[hidden] { display: none; }
 
 .appearance-options {
-  display: flex;
+  position: relative;
   padding: 2px;
   border: 1px solid var(--rule);
   border-radius: 2rem;
