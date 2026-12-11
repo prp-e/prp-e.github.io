@@ -44,3 +44,4 @@
       refresh();
     }
 
+    options.forEach((option) => {
