@@ -154,3 +154,60 @@ blockquote { color: var(--muted); }
   color: var(--cursor);
   font-size: 1.5rem;
 }
+
+.night-post-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  column-gap: 2rem;
+}
+
+.night-wordmark,
+.night-wordmark:visited {
+  color: var(--text);
+  font-weight: 700;
+  padding-block: 0.6rem;
+}
+
+.night-post {
+  max-width: 51rem;
+  margin-inline: auto;
+  padding-block-start: clamp(0.75rem, 3vw, 2.5rem);
+}
+
+.night-post .post-meta {
+  margin-block-end: 1.1rem;
+  font-family: ui-monospace, monospace;
+}
+
+.night-post .post-title {
+  margin-block-end: 1rem;
+  font-size: clamp(2.2rem, 6vw, 4.5rem);
+  font-weight: 780;
+  letter-spacing: -0.06em;
+  line-height: 1.04;
+  overflow-wrap: anywhere;
+}
+
+.night-post-subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+}
+
+.night-post .night-signal {
+  height: clamp(1.6rem, 5vw, 3.25rem);
+  margin-block: 1.35rem 0;
+}
+
+.night-post .post-content {
+  font-size: clamp(1rem, 1.8vw, 1.15rem);
+  line-height: 1.7;
+}
+
+.night-post figcaption {
+  margin-block-start: 0.65rem;
+  color: var(--muted);
+  font-family: ui-monospace, monospace;
+}
