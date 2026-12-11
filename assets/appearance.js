@@ -48,3 +48,4 @@
       option.addEventListener("change", () => { if (option.checked) choose(option.value); });
       option.addEventListener("click", () => { if (!preferred && option.checked) choose(option.value); });
     });
+    reset.addEventListener("click", () => {
