@@ -413,7 +413,7 @@ code,
   background: var(--panel);
 }
 
-.appearance-options label { position: relative; margin: 0; }
+.appearance-options::before {
 
 .appearance-options input {
   position: absolute;
