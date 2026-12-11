@@ -417,7 +417,7 @@ code,
 
 .appearance-options input {
   position: absolute;
-  inline-size: 1px;
+  inset: 0;
   block-size: 1px;
   opacity: 0;
   appearance: none;
