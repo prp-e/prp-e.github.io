@@ -11,6 +11,7 @@
   }
 
   if (preferred === "dim") preferred = "lights-out";
+  if (!modes.includes(preferred)) preferred = null;
 
   function applyTheme() {
     const mode = preferred || (system.matches ? "dark" : "light");
