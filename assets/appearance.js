@@ -46,3 +46,4 @@
 
     options.forEach((option) => {
       option.addEventListener("change", () => { if (option.checked) choose(option.value); });
+      option.addEventListener("click", () => { if (!preferred && option.checked) choose(option.value); });
