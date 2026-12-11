@@ -428,6 +428,7 @@ code,
 .appearance-options span {
   position: relative;
   display: grid;
+  place-items: center;
 
 .appearance-options input {
   position: absolute;
