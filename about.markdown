@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-# Muhammadreza Haghiri
+      <h2>From Visual Basic to Linux</h2>
 
       <h2>Computer vision and Persian</h2>
       <p>I got serious about AI through computer vision. I wrote tutorials in Persian because good material in my language was hard to find. I also built a sign-language recognition prototype and worked on Persian OCR, using separate detectors for digits and letters.</p>
