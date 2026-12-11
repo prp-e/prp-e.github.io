@@ -8,3 +8,4 @@
     preferred = localStorage.getItem(key);
   } catch {
     // The site can still follow the system when storage is unavailable.
+  }
