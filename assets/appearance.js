@@ -20,3 +20,4 @@
 
   applyTheme();
 
+  document.addEventListener("DOMContentLoaded", () => {
