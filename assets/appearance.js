@@ -5,3 +5,4 @@
   let preferred;
 
   try {
+    preferred = localStorage.getItem(key);
