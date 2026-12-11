@@ -53,3 +53,4 @@
       control.querySelector("input:checked").focus();
     });
     system.addEventListener("change", refresh);
+    refresh();
