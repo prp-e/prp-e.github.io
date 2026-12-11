@@ -36,3 +36,4 @@
     function choose(mode) {
       preferred = mode;
       try {
+        if (mode) localStorage.setItem(key, mode);
