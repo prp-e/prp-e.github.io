@@ -407,7 +407,7 @@ code,
 
 .appearance-options {
   position: relative;
-  padding: 2px;
+  display: grid;
   border: 1px solid var(--rule);
   border-radius: 2rem;
   background: var(--panel);
