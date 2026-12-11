@@ -1,6 +1,6 @@
 ---
 layout: default
-title: About
+title: About Me
 permalink: /about/
 ---
 <article class="about-workbench" aria-labelledby="about-name">
