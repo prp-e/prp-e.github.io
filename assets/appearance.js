@@ -54,3 +54,4 @@
     });
     system.addEventListener("change", refresh);
     refresh();
+    control.hidden = false;
