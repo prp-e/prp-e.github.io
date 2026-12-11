@@ -16,3 +16,4 @@
     const mode = preferred || (system.matches ? "dark" : "light");
     document.documentElement.dataset.appearance = mode;
     return mode;
+  }
