@@ -17,3 +17,4 @@
     document.documentElement.dataset.appearance = mode;
     return mode;
   }
+
