@@ -24,7 +24,7 @@
     const control = document.querySelector(".appearance[data-appearance]");
     if (!control) return;
 
-    const options = control.querySelectorAll('input[name="appearance"]');
+    const slider = control.querySelector('input[type="range"]');
     const reset = control.querySelector("[data-appearance-system]");
 
     function refresh() {
