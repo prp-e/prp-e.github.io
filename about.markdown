@@ -7,6 +7,7 @@ permalink: /about/
   <div class="about-workbench-grid">
     <div class="about-bio">
       <h1 id="about-name">Muhammadreza Haghiri</h1>
+      <p class="about-name-fa"><bdi lang="fa" dir="rtl">محمدرضا حقیری</bdi></p>
 
       <h2>From Visual Basic to Linux</h2>
       <p>My first program was a Visual Basic window with a “Hello World” label. A calculator came next, and school robotics competitions got me into C++. In high school, reading about operating-system design sent me down a Linux rabbit hole. I released an Ubuntu-based system called Jabir OS, which brought me into the free-software community. I went on to study computer hardware engineering at Islamic Azad University, Central Tehran Branch.</p>
