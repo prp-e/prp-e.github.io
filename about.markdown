@@ -15,3 +15,4 @@ permalink: /about/
 
     <figure class="about-illustration">
       <img src="{{ '/assets/about/workbench.webp' | relative_url }}" width="1122" height="1402" alt="Cyan line art of Muhammadreza Haghiri adjusting a floating waveform at a standing workbench">
+    </figure>
