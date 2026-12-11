@@ -1,0 +1,11 @@
+<li class="project-card">
+  <a href="{{ include.url | escape }}">
+    <div class="project-illustration">
+      <img src="{{ include.image | relative_url }}" alt="" width="360" height="210">
+    </div>
+    <div class="project-label">
+      <h2 dir="auto">{{ include.name | escape }}</h2>
+      <span class="project-arrow" aria-hidden="true">↗</span>
+    </div>
+  </a>
+</li>

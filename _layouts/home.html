@@ -12,13 +12,11 @@
 
     <main>
       <section class="night-hero" aria-labelledby="site-title">
-        <h1 id="site-title">{% assign title_words = site.title | split: ' ' %}
-          {% for word in title_words %}{% if forloop.last %}<span>{{ word | escape }}</span>{% else %}{{ word | escape }} {% endif %}{% endfor %}</h1>
+        <h1 id="site-title">{{ site.title | escape }}</h1>
         {% include night-signal.html %}
-        <p class="night-tagline">The demonstration speaks for itself.</p>
       </section>
 
-      {{ content }}
+      <div class="wrapper home-projects">{{ content }}</div>
     </main>
 
     {%- include footer.html -%}
