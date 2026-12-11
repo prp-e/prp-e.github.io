@@ -433,7 +433,7 @@ code,
 }
 
 .appearance-options input::-webkit-slider-thumb {
-  border-color: var(--signal);
+  appearance: none;
   background: var(--canvas);
 }
 
