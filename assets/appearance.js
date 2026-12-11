@@ -3,3 +3,4 @@
   const modes = new Set(["light", "dark", "dim"]);
   const system = window.matchMedia("(prefers-color-scheme: dark)");
   let preferred;
+
