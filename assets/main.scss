@@ -421,6 +421,7 @@ code,
   border: 1px solid var(--signal);
   border-radius: 2rem;
   background: var(--canvas);
+  transform: translateX(calc(var(--appearance-position, 1) * 2.75rem));
 
 .appearance-options input {
   position: absolute;
