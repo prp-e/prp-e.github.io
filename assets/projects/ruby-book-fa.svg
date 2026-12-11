@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" fill="none">
+  <g stroke="#79eaff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 152c-28-20-62-25-103-17V55c42-8 76-2 103 18 27-20 61-26 103-18v80c-41-8-75-3-103 17Z M180 73v79"/>
+    <path d="M77 68H61v81c51-8 88-3 119 15 31-18 68-23 119-15V68h-16"/>
+    <path d="m103 91 9-7m-9 7 9 7m31-14 9 7-9 7m-10-18-8 22 M99 116c23-2 42 1 57 8 M204 124c16-7 34-10 57-8"/>
+    <path d="M61 162v12h238v-12 M92 179v-10 M136 179v-10 M180 179v-10 M224 179v-10 M268 179v-10" opacity=".4"/>
+  </g>
+  <text x="233" y="99" text-anchor="middle" fill="#79eaff" font-size="25" font-family="Tahoma, sans-serif" direction="rtl">روبی</text>
+  <path d="M247 43v22l8-5 8 5V43" stroke="#ffc34d" stroke-width="2" stroke-linejoin="round"/>
+</svg>
