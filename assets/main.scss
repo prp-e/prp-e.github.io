@@ -416,6 +416,7 @@ code,
 .appearance-options::before {
   content: "";
   position: absolute;
+  inset: 2px auto 2px 2px;
 
 .appearance-options input {
   position: absolute;
